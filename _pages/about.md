@@ -8,7 +8,7 @@ redirect_from:
   - /about.html
 ---
 
-I am a fifth-year PhD candidate in Computer Sciences at the University of Wisconsin–Madison. My research lies at the intersection of optimization and machine learning theory. I study the geometric and statistical structures that make challenging learning and optimization problems efficiently solvable, and design algorithms that exploit these structures.
+I am a sixth-year PhD candidate in Computer Sciences at the University of Wisconsin–Madison. My research lies at the intersection of optimization and machine learning theory. I study the geometric and statistical structures that make challenging learning and optimization problems efficiently solvable, and design algorithms that exploit these structures.
 I am very fortunate to be advised by Prof. [Jelena Diakonikolas](http://www.jelena-diakonikolas.com) and to have collaborated with Prof. [Ilias Diakonikolas](http://www.iliasdiakonikolas.org) and many other wonderful researchers. Before coming to Madison, I earned my B.S. in Mathematics from Shandong University.
 
 
@@ -82,6 +82,8 @@ Talks
 ====
 
 <ul class="compact-list">
+  <li><em>Learning Positive Combinations of ReLUs in Fully Polynomial Time</em>, SIAM Conference on Mathematics of Data Science, November 2026, Salt Lake City, UT</li>
+  <li><em>When Is Nonconvexity Not a Problem -- Benign Landscapes and Hidden Curvature in Learning on the Sphere</em>, INFORMS Annual Meeting, November 2026, San Francisco, CA</li>
   <li><em>When Is Nonconvexity Not a Problem -- Benign Landscapes and Hidden Curvature in Learning on the Sphere</em>, MOPTA, August 2026, Lehigh University</li>
   <li><em>Robustly Learning Single-Index Models</em>, INFORMS Annual Meeting, October 2025, Atlanta, GA</li>
   <li><em>Sample and Computationally Efficient Robust Learning of Gaussian Single-Index Models</em>, IFDS Forum, October 2024, UW-Madison</li>
