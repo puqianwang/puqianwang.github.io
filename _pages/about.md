@@ -19,7 +19,7 @@ Publications
 ======
 
 <ol class="publication-list">
-    <li><p class="publication__title">Parameter-Free Riemannian Gradient Methods for Computing Both Extremal Eigenvectors</p><p class="publication__authors">Qiushi Lu, Jelena Diakonikolas, <strong class="publication__me">Puqian Wang</strong></p><p class="publication__venue"><a href="/files/LDW-parameter-free%20RGD.pdf">PDF</a></p></li>
+    <li><p class="publication__title">Parameter-Free Riemannian Gradient Methods for Computing Both Extremal Eigenvectors</p><p class="publication__authors">Qiushi Lu, Jelena Diakonikolas, <strong class="publication__me">Puqian Wang</strong></p><p class="publication__venue"><em>In submission &middot; 2026</em> <a href="/files/LDW-parameter-free%20RGD.pdf">PDF</a>, <a href="https://arxiv.org/abs/2612.34026">arXiv</a></p></li>
   <li>
     <p class="publication__title">Learning Positive Combinations of ReLUs in Fully Polynomial Time</p>
     <p class="publication__authors">Ilias Diakonikolas, Jelena Diakonikolas, <strong class="publication__me">Puqian Wang</strong>, Nikos Zarifis <span class="publication__alphabetic">(alphabetical)</span></p>
